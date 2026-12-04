@@ -1,6 +1,6 @@
 # Exp-11--Record-IMPLEMENTATION-OF-HUFFMAN-CODING
-# DEVELOPED BY : ASHWIN BAALAJI V K
-# REG NO : 212225230026
+# DEVELOPED BY : Suvetha R
+# REG NO : 212225220113
 # Aim
 To implement Huffman coding to compress the data using Python.
 
@@ -78,7 +78,7 @@ for char, code in huffman_codes.items():
 ```
 
 # Output:
-Print the characters and its huffmancode
+# Print the characters and its huffmancode
 <img width="371" height="300" alt="image" src="https://github.com/user-attachments/assets/e1495717-1085-40a2-9c71-12f584e596fd" />
 
 # Result
